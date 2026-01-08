@@ -7,6 +7,21 @@ import { Link } from "react-router-dom";
 const Index = () => {
   return (
     <div className="min-h-screen bg-neutral-50 flex flex-col items-center min-w-[1000px]">
+      {/* Top Navigation Banner */}
+      <nav className="w-full bg-black py-4 px-6">
+        <div className="max-w-7xl mx-auto flex justify-center items-center gap-12">
+          <Link to="/research" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+            Research
+          </Link>
+          <Link to="/technology" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+            Technology
+          </Link>
+          <Link to="/innovation" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+            Innovation
+          </Link>
+        </div>
+      </nav>
+
       {/* Header Navigation */}
       <header className="w-full px-6 pt-6 pb-4 flex justify-end items-start relative">
         <div className="absolute w-full inset-[-32px] p-12 z-30">

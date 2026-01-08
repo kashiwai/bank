@@ -10,13 +10,13 @@ const Index = () => {
       {/* Top Navigation Banner */}
       <nav className="w-full bg-black py-4 px-6">
         <div className="max-w-7xl mx-auto flex justify-center items-center gap-12">
-          <Link to="#/research" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+          <Link to="/research" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
             Research
           </Link>
-          <Link to="#/technology" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+          <Link to="/technology" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
             Technology
           </Link>
-          <Link to="#/innovation" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+          <Link to="/innovation" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
             Innovation
           </Link>
         </div>
@@ -334,13 +334,13 @@ const Index = () => {
             </div>
             <div className="w-full flex flex-col items-center gap-8">
               <div className="flex flex-wrap justify-center items-center gap-8">
-                <Link to="#/research" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                <Link to="/research" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Research</div>
                 </Link>
-                <Link to="#/technology" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                <Link to="/technology" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Technology</div>
                 </Link>
-                <Link to="#/innovation" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                <Link to="/innovation" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Innovation</div>
                 </Link>
                 <div className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">

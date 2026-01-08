@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Brain, Database, Users, Zap, Eye, Heart, Headphones, Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Index = () => {
   return (
@@ -318,15 +319,15 @@ const Index = () => {
             </div>
             <div className="w-full flex flex-col items-center gap-8">
               <div className="flex flex-wrap justify-center items-center gap-8">
-                <div className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                <Link to="/research" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Research</div>
-                </div>
-                <div className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                </Link>
+                <Link to="/technology" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Technology</div>
-                </div>
-                <div className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                </Link>
+                <Link to="/innovation" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Innovation</div>
-                </div>
+                </Link>
                 <div className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Contact</div>
                 </div>

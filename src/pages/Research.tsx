@@ -102,7 +102,7 @@ const Research = () => {
     <div className="min-h-screen bg-neutral-50 flex flex-col items-center min-w-[1000px]">
       {/* Header */}
       <header className="w-full px-6 pt-6 pb-4 flex justify-between items-start relative">
-        <Link to="/" className="flex items-center gap-2 text-black hover:text-bank-neural transition-smooth relative z-40">
+        <Link to="#/" className="flex items-center gap-2 text-black hover:text-bank-neural transition-smooth relative z-40">
           <ArrowLeft className="w-5 h-5" />
           <span className="text-sm font-semibold font-plus-jakarta uppercase tracking-tight">Back to Home</span>
         </Link>
@@ -279,13 +279,13 @@ const Research = () => {
       <footer className="w-full px-6 py-12 bg-neutral-50 border-t border-black/10">
         <div className="w-full max-w-4xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-8">
-            <Link to="/" className="text-black hover:text-bank-neural transition-smooth">
+            <Link to="#/" className="text-black hover:text-bank-neural transition-smooth">
               <span className="text-2xl font-semibold">BANK</span>
             </Link>
             <nav className="flex items-center gap-6">
-              <Link to="/research" className="text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight">Research</Link>
-              <Link to="/technology" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Technology</Link>
-              <Link to="/innovation" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Innovation</Link>
+              <Link to="#/research" className="text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight">Research</Link>
+              <Link to="#/technology" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Technology</Link>
+              <Link to="#/innovation" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Innovation</Link>
             </nav>
           </div>
           <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase tracking-tight">

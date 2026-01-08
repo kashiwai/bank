@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Bot, Brain, Code, Database, Zap, ArrowLeft, Star, ExternalLink, Cpu, Globe, MessageSquare, Image, FileText, Music, Video, Search, BarChart } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router-dom-original";
 
 const Technology = () => {
   const aiTools = [

@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Zap, ArrowLeft, Server, Shield, Clock, Users, Cpu, Database, Globe, Bot, CheckCircle, XCircle, TrendingUp, Wrench, AlertTriangle, BarChart } from "lucide-react";
-import { Link } from "react-router-dom-original";
+import { Link } from "react-router-dom";
 
 const Innovation = () => {
   const currentProblems = [

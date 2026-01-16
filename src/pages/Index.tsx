@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Brain, Database, Users, Zap, Eye, Heart, Headphones, Phone, Mail, MapPin, Clock } from "lucide-react";
-import { Link } from "react-router-dom-original";
+import { Link } from "react-router-dom";
 
 const Index = () => {
   return (

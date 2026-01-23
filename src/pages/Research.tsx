@@ -286,6 +286,7 @@ const Research = () => {
               <Link to="/research" className="text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight">Research</Link>
               <Link to="/technology" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Technology</Link>
               <Link to="/innovation" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Innovation</Link>
+              <Link to="/staff" className="text-black hover:text-bank-neural text-sm font-semibold font-plus-jakarta uppercase tracking-tight transition-smooth">Staff</Link>
             </nav>
           </div>
           <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase tracking-tight">

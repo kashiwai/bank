@@ -19,6 +19,9 @@ const Index = () => {
           <Link to="/innovation" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
             Innovation
           </Link>
+          <Link to="/staff" className="text-neutral-50 hover:text-bank-neural transition-smooth text-sm font-semibold font-plus-jakarta uppercase tracking-tight">
+            Staff
+          </Link>
         </div>
       </nav>
 
@@ -342,6 +345,9 @@ const Index = () => {
                 </Link>
                 <Link to="/innovation" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Innovation</div>
+                </Link>
+                <Link to="/staff" className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
+                  <div className="text-neutral-50 text-2xl font-semibold leading-7">Staff</div>
                 </Link>
                 <div className="p-1 flex items-center gap-3 cursor-pointer hover:text-bank-neural transition-smooth">
                   <div className="text-neutral-50 text-2xl font-semibold leading-7">Contact</div>

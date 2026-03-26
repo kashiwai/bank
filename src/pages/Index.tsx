@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Brain, Database, Users, Zap, Eye, Heart, Headphones, Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Brain, Database, Users, Zap, Eye, Heart, Headphones, Mail, MapPin, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Index = () => {
@@ -278,17 +278,10 @@ const Index = () => {
               <div className="w-full flex flex-row gap-4">
                 <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-[7.5rem]">
                   <div className="w-full text-neutral-50/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight flex items-center gap-2">
-                    <Phone className="w-3 h-3" />
-                    Phone:
-                  </div>
-                  <div className="w-full text-neutral-50 text-2xl font-medium leading-7">+81 (3) 5555-0198</div>
-                </Card>
-                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-[7.5rem]">
-                  <div className="w-full text-neutral-50/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight flex items-center gap-2">
                     <Mail className="w-3 h-3" />
                     Email:
                   </div>
-                  <div className="w-full text-neutral-50 text-2xl font-medium leading-7">research@bank-corp.jp</div>
+                  <div className="w-full text-neutral-50 text-2xl font-medium leading-7">info@aibank24.com</div>
                 </Card>
               </div>
             </div>

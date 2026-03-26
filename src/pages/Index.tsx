@@ -37,7 +37,7 @@ const Index = () => {
         <div className="flex flex-row gap-16 items-start pt-2 relative z-40">
           <div className="flex flex-col items-start gap-1">
             <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Location:</div>
-            <div className="text-black text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Tokyo, Japan</div>
+            <div className="text-black text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Osaka, Japan</div>
           </div>
           <div className="flex flex-col items-start gap-1">
             <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Innovation Hours:</div>
@@ -258,9 +258,9 @@ const Index = () => {
                     Location:
                   </div>
                   <div className="w-full text-neutral-50 text-2xl font-medium leading-7">
-                    Tokyo, Japan 100-0001
+                    1-2-2 Umeda, Kita-ku
                     <br />
-                    Shibuya District
+                    Osaka-shi, Osaka, Japan
                   </div>
                 </Card>
                 <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-[7.5rem]">

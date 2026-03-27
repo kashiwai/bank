@@ -7,6 +7,7 @@ import { Link } from "react-router-dom";
 const Index = () => {
   return (
     <div className="min-h-screen bg-neutral-50 flex flex-col items-center min-w-[1000px]">
+      {/* BANK Corporation - Updated 2026 */}
       {/* Top Navigation Banner */}
       <nav className="w-full bg-black py-4 px-6">
         <div className="max-w-7xl mx-auto flex justify-center items-center gap-12">

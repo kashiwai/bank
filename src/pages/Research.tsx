@@ -99,7 +99,7 @@ const Research = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-neutral-50 flex flex-col items-center min-w-[1000px]">
+    <div className="min-h-screen bg-neutral-50 flex flex-col items-center w-full overflow-x-hidden">
       {/* Header */}
       <header className="w-full px-6 pt-6 pb-4 flex justify-between items-start relative">
         <Link to="/" className="flex items-center gap-2 text-black hover:text-bank-neural transition-smooth relative z-40">

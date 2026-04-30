@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-neutral-50 flex flex-col items-center min-w-[1000px]">
+    <div className="min-h-screen bg-neutral-50 flex flex-col items-center w-full overflow-x-hidden">
       {/* BANK Corporation - Updated 2026 */}
       {/* Top Navigation Banner */}
       <nav className="w-full bg-black py-4 px-6">
@@ -28,19 +28,19 @@ const Index = () => {
 
       {/* Header Navigation */}
       <header className="w-full px-6 pt-6 pb-4 flex justify-end items-start relative">
-        <div className="absolute w-full inset-[-32px] p-12 z-30">
-          <div className="text-black text-[200px] xl:text-[300px] font-semibold uppercase leading-[0.8]">
+        <div className="absolute w-full inset-x-0 top-0 sm:inset-[-32px] p-6 sm:p-12 z-30 pointer-events-none">
+          <div className="text-black text-[64px] sm:text-[120px] md:text-[180px] xl:text-[300px] font-semibold uppercase leading-[0.8] break-all">
             <div>BANK</div>
             <div>CORP</div>
             <div>ORATION</div>
           </div>
         </div>
-        <div className="flex flex-row gap-16 items-start pt-2 relative z-40">
-          <div className="flex flex-col items-start gap-1">
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-8 xl:gap-16 items-end sm:items-start pt-2 relative z-40">
+          <div className="flex flex-col items-end sm:items-start gap-1">
             <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Location:</div>
-            <div className="text-black text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Osaka, Japan</div>
+            <div className="text-black text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Southport, Australia</div>
           </div>
-          <div className="flex flex-col items-start gap-1">
+          <div className="hidden sm:flex flex-col items-start gap-1">
             <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Innovation Hours:</div>
             <div className="text-black text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">24/7 Research Active</div>
           </div>
@@ -54,11 +54,11 @@ const Index = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="w-full px-6 pt-[7.5rem] xl:pt-[10.5rem] pb-6 flex flex-col items-center min-h-[860px]">
-        <div className="w-full grid grid-cols-[1fr_24rem] gap-8 h-full">
-          <div className="flex-1 flex flex-col">
-            <div className="h-[644px] overflow-hidden bg-blend-screen bg-[linear-gradient(to_bottom,#0080FF,#0080FF),url('https://images.unsplash.com/photo-1627637820550-423ab938955c?w=800&auto=format&fit=crop&q=80')] bg-cover bg-center animate-pulse-glow"></div>
-            <div className="flex justify-between items-center gap-4 bg-[#F4F4F4] p-4">
+      <section className="w-full px-6 pt-[16rem] sm:pt-[20rem] md:pt-[24rem] xl:pt-[10.5rem] pb-6 flex flex-col items-center xl:min-h-[860px]">
+        <div className="w-full grid grid-cols-1 xl:grid-cols-[1fr_24rem] gap-6 xl:gap-8 h-full">
+          <div className="flex-1 flex flex-col order-2 xl:order-1">
+            <div className="h-[280px] sm:h-[400px] xl:h-[644px] overflow-hidden bg-blend-screen bg-[linear-gradient(to_bottom,#0080FF,#0080FF),url('https://images.unsplash.com/photo-1627637820550-423ab938955c?w=800&auto=format&fit=crop&q=80')] bg-cover bg-center animate-pulse-glow"></div>
+            <div className="flex flex-wrap justify-between items-center gap-2 sm:gap-4 bg-[#F4F4F4] p-4">
               <div className="text-black text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">Neural Interface Research</div>
               <div className="flex items-center gap-2">
                 <div className="text-black/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight">2026 Q1</div>
@@ -67,8 +67,8 @@ const Index = () => {
               </div>
             </div>
           </div>
-          <div className="w-96 flex-shrink-0 h-full flex flex-col justify-between">
-            <div className="text-black text-5xl font-semibold uppercase leading-tight">
+          <div className="w-full xl:w-96 flex-shrink-0 h-full flex flex-col justify-between gap-6 order-1 xl:order-2">
+            <div className="text-black text-4xl sm:text-5xl font-semibold uppercase leading-tight">
               <div>Unlocking</div>
               <div>Human</div>
               <div>Potential</div>
@@ -83,15 +83,15 @@ const Index = () => {
       </section>
 
       {/* Research Areas Section */}
-      <section className="w-full px-6 pt-10 pb-72 flex flex-col items-center">
-        <div className="w-full flex flex-col items-center gap-20">
+      <section className="w-full px-6 pt-10 pb-24 sm:pb-48 xl:pb-72 flex flex-col items-center">
+        <div className="w-full flex flex-col items-center gap-12 sm:gap-20">
           {/* Active Research */}
           <div className="w-full pt-12 border-t border-black/10 flex flex-col items-start gap-8">
             <div className="w-full flex justify-between items-center gap-4">
               <div className="flex-1 text-black text-2xl font-semibold leading-7">Active Research</div>
               <div className="text-black/30 text-2xl font-medium leading-7">06</div>
             </div>
-            <div className="w-full grid grid-cols-2 gap-4">
+            <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Brain Implant Research */}
               <Card className="bg-black/5 flex flex-col items-start border-0">
                 <div className="w-full flex-1 p-6 flex flex-col items-start relative aspect-[688/560] bg-blend-color bg-[linear-gradient(to_bottom,#0080FF,#0080FF),url('https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=800&auto=format&fit=crop&q=80')] bg-cover bg-center">
@@ -235,7 +235,7 @@ const Index = () => {
       </section>
 
       {/* Company Details Section */}
-      <section className="w-full px-6 py-72 bg-black flex flex-col items-center">
+      <section className="w-full px-6 py-24 sm:py-48 xl:py-72 bg-black flex flex-col items-center">
         <div className="w-full flex flex-col items-center gap-4">
           <div className="w-full flex flex-col xl:flex-row justify-start items-start gap-4">
             <div className="flex-1 flex flex-col items-start gap-8">
@@ -252,24 +252,24 @@ const Index = () => {
               </div>
             </div>
             <div className="flex-1 flex flex-col items-start gap-4">
-              <div className="w-full flex flex-row gap-4">
-                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-[7.5rem]">
+              <div className="w-full flex flex-col sm:flex-row gap-4">
+                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-12 sm:gap-[7.5rem]">
                   <div className="w-full text-neutral-50/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight flex items-center gap-2">
                     <MapPin className="w-3 h-3" />
                     Location:
                   </div>
-                  <div className="w-full text-neutral-50 text-2xl font-medium leading-7">
-                    1-2-2 Umeda, Kita-ku
+                  <div className="w-full text-neutral-50 text-xl sm:text-2xl font-medium leading-7">
+                    11 Andrews Street, U806
                     <br />
-                    Osaka-shi, Osaka, Japan
+                    Southport QLD 4215, Australia
                   </div>
                 </Card>
-                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-[7.5rem]">
+                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-12 sm:gap-[7.5rem]">
                   <div className="w-full text-neutral-50/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight flex items-center gap-2">
                     <Clock className="w-3 h-3" />
                     Research Hours:
                   </div>
-                  <div className="w-full text-neutral-50 text-2xl font-medium leading-7">
+                  <div className="w-full text-neutral-50 text-xl sm:text-2xl font-medium leading-7">
                     24/7 Active
                     <br />
                     Innovation Never Stops
@@ -277,12 +277,12 @@ const Index = () => {
                 </Card>
               </div>
               <div className="w-full flex flex-row gap-4">
-                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-[7.5rem]">
+                <Card className="flex-1 p-6 bg-bank-dark border-0 flex flex-col items-start gap-12 sm:gap-[7.5rem]">
                   <div className="w-full text-neutral-50/60 text-xs font-semibold font-plus-jakarta uppercase leading-5 tracking-tight flex items-center gap-2">
                     <Mail className="w-3 h-3" />
                     Email:
                   </div>
-                  <div className="w-full text-neutral-50 text-2xl font-medium leading-7">info@aibank24.com</div>
+                  <div className="w-full text-neutral-50 text-xl sm:text-2xl font-medium leading-7 break-all">info@aibank24.com</div>
                 </Card>
               </div>
             </div>
@@ -301,8 +301,8 @@ const Index = () => {
       </section>
 
       {/* Vision Statement Section */}
-      <section className="w-full px-6 py-96 flex justify-center items-center bg-cover bg-center bg-no-repeat bg-neural-pattern" style={{backgroundImage: "url('https://images.unsplash.com/photo-1614189249054-df6749c95f4d?w=1200&auto=format&fit=crop&q=80')"}}>
-        <div className="w-full max-w-[560px] px-12 pt-28 pb-12 bg-neutral-50 flex flex-col items-start gap-28 shadow-neural">
+      <section className="w-full px-6 py-24 sm:py-48 xl:py-96 flex justify-center items-center bg-cover bg-center bg-no-repeat bg-neural-pattern" style={{backgroundImage: "url('https://images.unsplash.com/photo-1614189249054-df6749c95f4d?w=1200&auto=format&fit=crop&q=80')"}}>
+        <div className="w-full max-w-[560px] px-6 sm:px-12 pt-16 sm:pt-28 pb-8 sm:pb-12 bg-neutral-50 flex flex-col items-start gap-16 sm:gap-28 shadow-neural">
           <div className="w-full flex flex-col items-center gap-12">
             <div className="w-full max-w-[27.5rem] text-center text-black text-2xl font-semibold uppercase leading-tight">
               "We believe humans use only 10% of their brain capacity. Our mission is to unlock 40% through revolutionary technology."
@@ -322,7 +322,7 @@ const Index = () => {
 
       {/* Footer */}
       <footer className="w-full px-6 pt-28 pb-6 bg-black flex flex-col items-center">
-        <div className="w-full flex flex-col items-center gap-72">
+        <div className="w-full flex flex-col items-center gap-24 sm:gap-48 xl:gap-72">
           <div className="w-full flex flex-col items-center gap-16">
             <div className="flex justify-center items-end overflow-hidden">
               <div className="w-28 h-[9rem] bg-gradient-neural origin-top-left z-10 translate-x-9 rounded animate-float" style={{animationDelay: '0s'}}></div>
@@ -354,7 +354,7 @@ const Index = () => {
               </div>
             </div>
           </div>
-          <div className="w-full text-center text-neutral-50 text-[280px] xl:text-[340px] font-semibold uppercase leading-tight animate-pulse-glow">
+          <div className="w-full text-center text-neutral-50 text-[96px] sm:text-[160px] md:text-[220px] xl:text-[340px] font-semibold uppercase leading-tight animate-pulse-glow break-all">
             BANK
           </div>
         </div>
